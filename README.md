@@ -15,6 +15,7 @@ are important notices.
         replaced with scrollspy from bootstrap
     4. added screen size responsive font size for product page details, size chart, and care instruction headings
     5. fixed and added tabindexes in multiple sections in all html files for better keyboard navigation
+    6. fixed Alt Text for images
 ----Updates 11/20/2026----
 
 DO NOT USE product-1.html and script.js as template for navbar & footer
