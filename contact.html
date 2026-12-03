@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | BETTR</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <!--custom css goes AFTER bootstrap so our styles can override it-->
     <link rel="stylesheet" href="styles/style.css">
-    <script src="js/navigation.js" defer></script>
     <script src="js/contact-mailto.js" defer></script>
 </head>
 <body class="d-flex flex-column min-vh-100">
@@ -36,15 +36,15 @@
                 </div>
                 <div class="drawer-body md:justify-content-between md:mx-12">
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 mt-3 md:mt-0">
-                        <ul class="nav navbar-nav nav-underline gap-2 md:gap-4">
+                        <ul class="nav navbar-nav gap-2 md:gap-4">
                             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                             <li class="nav-item"><a class="nav-link" href="index.html#shop">Shop</a></li>
                         </ul>
                     </div>
                     <div class="d-flex flex-column md:flex-row md:align-items-center md:ms-auto gap-3 md:gap-4 mt-3 md:mt-0">
-                        <ul class="nav navbar-nav nav-underline gap-2 md:gap-4">
+                        <ul class="nav navbar-nav gap-2 md:gap-4">
                         <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link active fw-bold" aria-current="page" href="contact.html">Contact</a></li>
                         </ul>
                     </div>
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 md:mb-1 ">
@@ -58,96 +58,92 @@
         </div>
     </nav>
 
-    <header class="pt-12">
-        <!--Hero Section-->
-        <section class="py-12 bg-primary">
-            <div class="container">
-                <h2 class="fs-4xl fw-bold">Say hello.</h2>
-                <p class="mb-0">
-                Got something on your mind? <br>
-                Whether it's about your order or anything in between, <br>
+    <!--Header: "Say hello." band-->
+    <header class="bg-secondary py-12">
+        <div class="container pt-8">
+            <h1 class="fw-bold mb-4">Say hello.</h1>
+            <p class="text-muted small mb-0 hero-contact-text">
+                Got something on your mind?<br>
+                Whether it's about your order or anything in between,<br class="d-none md:d-inline">
                 we'd love to hear from you.
-                </p>
-            </div>
-        </section>
+            </p>
+        </div>
     </header>
 
-    <main>
-        <!--Short message, Business Hours & Response Time-->
-        <section class="bg-secondary py-12">
-            <form id="contact-form" class="contact-form" action="#" method="post">
-                <div class="container">
-                <div class="row g-4 align-items-start">
-                    
-                    <!-- Left Column -->
-                    <div class="col-12 md:col-6">
-                    <h3>Always a room for BETTR.</h3>
-                    <p class="mb-6">
-                        We're constantly learning and finding ways to improve. <br>
-                        Your thoughts and feedback help us move in the right direction. <br><br>
-                        For concerns related to your order, please include your order number in your message.
-                    </p>
+    <main id="contact">
+        <!--Section 1: Contact Info (left) and Message Form (right)-->
+        <section class="py-12 bg-standard">
+            <div class="container py-8">
+                <div class="row g-8 align-items-start">
 
-                    <div class="d-flex align-items-start gap-4 mb-4">
-                        <div class="md:col-2 col-3">
-                            <img src="images/clock-icon.png" alt="business-hours-img" class="contact-body-img">
-                        </div>
-                        <div>
-                            <h3 class="fw-bold fs-lg mb-1">Business Hours</h3>
-                            <p class="fs-md mb-0">
-                                Monday - Friday <br>
-                                9:00 AM - 6:00 PM (PDT)
-                            </p>
-                        </div>
+                    <!--Left: Info text, Business Hours, Response Time-->
+                    <div class="col-12 lg:col-6">
+                        <h2 class="fs-lg fw-bold mb-2">Always a room for BETTR.</h2>
+                        <p class="mb-4">
+                            We're constantly learning and finding ways to improve.
+                            Your thoughts and feedback help us move in the right direction.
+                        </p>
+                        <p class="mb-8">
+                            For concerns related to your order, please include your order number in your message.
+                        </p>
+
+                        <ul class="list-unstyled d-flex flex-column gap-6 mb-0">
+                            <li class="d-flex align-items-start gap-4">
+                                <!--Clock icon-->
+                                <picture>
+                                    <source srcset="images/clock-icon-dark.png" media="(prefers-color-scheme: dark)">
+                                    <img src="images/clock-icon.png" alt="business-hours-img" class="contact-body-img">
+                                </picture>
+                                <div>
+                                    <h3 class="fs-lg fw-bold mb-1 bg-standard">Business Hours</h3>
+                                    <p class="mb-0 bg-standard">Monday - Friday<br>9:00 AM - 6:00 PM (PHT)</p>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-start gap-4">
+                                <!--Speech bubble icon-->
+                                <picture>
+                                    <source media="(prefers-color-scheme: dark)" srcset="images/chat-icon-dark.png">
+                                    <img src="images/chat-icon.png" alt="response-time-img" class="contact-body-img">
+                                </picture>
+                                <div>
+                                    <h3 class="fs-lg fw-bold mb-1 bg-standard">Response Time</h3>
+                                    <p class="mb-0 bg-standard">We typically respond within 1-2 business days.</p>
+                                </div>
+                            </li>
+                        </ul>
                     </div>
 
-                    <div class="d-flex align-items-start gap-4">
-                        <div class="md:col-2 col-3">
-                            <img src="images/chat-icon.png" alt="response-time-img" class="contact-body-img">
-                        </div>
-                        <div>
-                            <h3 class="fw-bold fs-lg mb-1">Response Time</h3>
-                            <p class="fs-md mb-0">We typically respond within 1-2 business days</p>
-                        </div>
-                    </div>
-                    </div>
+                    <!--Right: Message Form-->
+                    <div class="col-12 lg:col-6">
+                        <form id="form-contact-message" class="bg-3 p-6 md:p-10">
+                            <div class="mb-6">
+                                <label for="form-contact-name" class="form-label fw-bold">Name (required)</label>
+                                <input type="text" id="form-contact-name" name="name" class="form-control rounded-0 contact-form-input" autocomplete="name" required>
+                            </div>
+                            <div class="mb-6">
+                                <label for="form-contact-email" class="form-label fw-bold">Email Address (required)</label>
+                                <input type="email" id="form-contact-email" name="email" class="form-control rounded-0 contact-form-input" autocomplete="email" required>
+                            </div>
+                            <div class="mb-6">
+                                <label for="form-contact-text" class="form-label fw-bold">Message (required)</label>
+                                <textarea id="form-contact-text" name="message" rows="5" class="form-control rounded-0 contact-form-input" required></textarea>
+                            </div>
 
-                    <!-- Right Column (Form Card) -->
-                    <div class="col-12 md:col-6">
-                    <div class="bg-primary p-6 md:p-8">
-                        <div class="pb-4">
-                        <label class="fw-bold fs-lg" for="input-name">Name <span class="required fw-normal">(Required)</span></label>
-                        <input type="text" class="form-control rounded-0 border-black" id="input-name" name="input-name" required autocomplete="name">
-                        </div>
-                        <div class="pb-4">
-                        <label class="fw-bold fs-lg" for="email">Email Address <span class="required fw-normal">(Required)</span></label>
-                        <input type="email" class="form-control rounded-0 border-black" id="email" name="email" required autocomplete="email">
-                        </div>
-                        <div class="pb-4">
-                        <label class="fw-bold fs-lg" for="topic">Select a Topic <span class="required fw-normal">(Required)</span></label>
-                        <select id="topic" class="form-control rounded-0 border-black" required>
-                            <option value="">Choose a topic</option>
-                            <option value="order">A question about an order</option>
-                            <option value="product">A question about a product</option>
-                            <option value="feedback">Send a feedback</option>
-                            <option value="other">Other</option>
-                        </select>
-                        </div>
-                        <div class="pb-6">
-                        <label class="fw-bold fs-lg" for="message">Message <span class="required fw-normal">(Required)</span></label>
-                        <textarea class="form-control rounded-0 border-black" name="message" rows="3" id="message" required></textarea>
-                        </div>
-                        <div class="d-flex">
-                        <button class="bg-secondary send-message-btn ms-auto py-3 px-8 border-black" type="submit">Send Message</button>
-                        </div>
-                    </div>
+                            <div class="d-flex flex-wrap align-items-center justify-content-end gap-3">
+                                <p class="text-muted small d-flex align-items-start gap-2 mb-0">
+                                    <span aria-hidden="true">ⓘ</span>
+                                    <span>Opens your email app with your message filled in.</span>
+                                </p>
+                                <button type="submit" class="btn rounded-0 px-4 py-2 send-message-btn">Send message</button>
+                            </div>
+                        </form>
                     </div>
 
                 </div>
-                </div>
-            </form>
+            </div>
         </section>
     </main>
+
     <footer class="bg-1 mt-auto" id="contact">
         <div class="container pt-4">
             <div class="row g-4 mb-12 mt-2">
@@ -160,7 +156,7 @@
                         <li class="nav-item fg-2"><a class="nav-link" href="index.html">Home</a></li>
                         <li class="nav-item fg-2"><a class="nav-link" href="index.html#shop">Shop</a></li>
                         <li class="nav-item fg-2"><a class="nav-link" href="index.html#about">About</a></li>
-                        <li class="nav-item fg-2"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item fg-2"><a class="nav-link" href="#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="col-12 md:col-3">
@@ -171,9 +167,9 @@
                     </ul>
                 </div>
                 <div class="col-12 md:col-3">
-                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
+                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0 bg-primary"><!--fixed dark mode white font color by adding bg-primary-->
                         <li><b>Get in touch:</b></li>
-                        <li class="fs-sm"><a href="contact.html">hello@examplewebsite142.com</a></li>
+                        <li class="fs-sm"><a href="#contact">hello@examplewebsite142.com</a></li>
                         <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
                             <li><img src="images/insta-icon.png" alt="instagram-link" style="width: 24px;height: auto;"></li>
                         </ul>

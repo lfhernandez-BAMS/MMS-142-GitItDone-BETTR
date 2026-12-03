@@ -9,9 +9,136 @@
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
     <link rel="stylesheet" href="styles/style.css">
-    <script src="js/navigation.js" defer></script>
+
+    <style>
+    /* MAIN CONTENT */
+
+.privacy-page .privacy-content {
+    width: 100%;
+    padding: 60px 20px;
+}
+
+/* GENERAL TEXT */
+
+.privacy-page .privacy-content p,
+.privacy-page .privacy-content li {
+    font-family: var(--bs-body-font);
+    font-size: 15px;
+    line-height: 1.8;
+}
+/* JUSTIFIED TEXT ALIGNMENT */
+
+.privacy-page .privacy-section p,
+.privacy-page .privacy-section li,
+.privacy-page .privacy-introduction p {
+    text-align: justify;
+}
+/* INTRODUCTION AND POLICY SECTIONS */
+
+.privacy-page .privacy-introduction,
+.privacy-page .privacy-section {
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* INTRODUCTION */
+
+.privacy-page .privacy-introduction {
+    margin-bottom: 60px;
+}
+        .privacy-page .privacy-introduction h2 {
+    font-family: var(--bs-heading-font);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+ 
+
+.privacy-page .privacy-introduction p {
+    margin-bottom: 20px;
+}
+
+/* POLICY SECTIONS */
+
+.privacy-page .privacy-section {
+    margin-bottom: 55px;
+}
+
+.privacy-page .privacy-section h2 {
+    font-family: var(--bs-heading-font);
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+/* SECTION NUMBER AND HEADING */
+
+.privacy-page .privacy-section-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.privacy-page .privacy-section-heading .privacy-number {
+    font-family: var(--bs-heading-font);
+    font-size: 16px;
+    font-weight: 400;
+    flex-shrink: 0;
+}
+
+.privacy-page .privacy-section-heading h2 {
+    margin-bottom: 0;
+}
+/* BULLET POINTS */
+
+.privacy-page .privacy-section ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.privacy-page .privacy-section li {
+    margin-bottom: 8px;
+    color: var(--theme-color);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .privacy-page .privacy-content {
+        padding: 40px 20px;
+    }
+
+    .privacy-page .privacy-introduction {
+        margin-bottom: 40px;
+    }
+
+    .privacy-page .privacy-section {
+        margin-bottom: 40px;
+    }
+
+    .privacy-page .privacy-section h2 {
+        font-size: 21px;
+    }
+
+    .privacy-page .privacy-content p,
+    .privacy-page .privacy-content li {
+        font-size: 14px;
+    }
+
+}
+   /* PRIVACY POLICY HEADER TITLE */
+
+.privacy-page header.privacy h1 {
+    font-family: var(--bs-heading-font);
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}     
+    </style>
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body class="d-flex flex-column min-vh-100 privacy-page">
     <nav class="navbar md:navbar-expand bg-1 fixed-top py-3 border-bottom">
         <div class="container">
         
@@ -34,7 +161,7 @@
                 </div>
                 <div class="drawer-body md:justify-content-between md:mx-12">
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 mt-3 md:mt-0">
-                        <ul class="nav navbar-nav nav-underline gap-2 md:gap-4">
+                        <ul class="nav navbar-nav gap-2 md:gap-4">
                             <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
                             <li class="nav-item"><a class="nav-link" href="index.html#shop">Shop</a></li>
                         </ul>
@@ -56,16 +183,17 @@
             </dialog>
         </div>
     </nav>
-    <header class="privacy">
-        <div class="container">
-            <h1>Privacy Policy</h1>
+    <header class="privacy pt-12 bg-secondary">
+        <div class="container pt-12 pb-4">
+            <h1 tabindex="0">Privacy Policy</h1>
             <p>
                 At BETTR, your privacy matters. Our Privacy Policy explains how we collect, use, and protect your personal information when you browse our website, contact us, or place an order. We are committed to handling your information responsibly and transparently.
             </p>
         </div>
     </header>
-    <main class="privacy-content">
+    <main class="privacy-content bg-standard">
         <section class="privacy-introduction">
+            <h2 tabindex="0">Introduction</h2>
             <p>
                 This website is owned and operated by BETTR. We respect your privacy and understand the importance of knowing how your personal information is collected, used, and protected. This Privacy Policy explains how we handle personal information that you provide when visiting our website, contacting us, or submitting an order inquiry.
             </p>
@@ -79,7 +207,11 @@
             </p>
         </section>
         <section class="privacy-section">
-            <h2>01. Your Information</h2>
+             <section class="privacy-section">
+            <div class="privacy-section-heading">
+        <span class="privacy-number" tabindex="0">01</span>
+        <h2>Your Information</h2>
+    </div>  
             <p>
                 BETTR may collect personal information that you voluntarily provide when contacting us or placing an order, including:
             </p>
@@ -94,7 +226,11 @@
             </p>
         </section>
         <section class="privacy-section">
-            <h2>02. Information Security</h2>
+              <section class="privacy-section">
+            <div class="privacy-section-heading">
+        <span class="privacy-number" tabindex="0">02</span>
+        <h2>Information Security</h2>
+    </div>
 
             <p>
                 The information you provide may be used to:
@@ -113,7 +249,11 @@
             </p>
         </section>
          <section class="privacy-section">
-            <h2>03. Email Communications</h2>
+              <section class="privacy-section">
+            <div class="privacy-section-heading">
+        <span class="privacy-number" tabindex="0">03</span>
+        <h2>Email Communications</h2>
+    </div>
 
             <p>
                 BETTR uses an email-based ordering process. When you click the Order Now button, your email application may open a pre-filled message containing your selected product, size, quantity, and other relevant order details.
@@ -128,7 +268,11 @@
             </p>
         </section>
          <section class="privacy-section">
-            <h2>04. Information Sharing</h2>
+              <section class="privacy-section">
+            <div class="privacy-section-heading">
+        <span class="privacy-number" tabindex="0">04</span>
+        <h2>Information Sharing</h2>
+    </div> 
 
             <p>
                 BETTR does not sell your personal information. Your information may be shared with service providers when necessary to operate the website or respond to your requests, or when disclosure is required or permitted by applicable law.
@@ -136,6 +280,87 @@
 
             <p>
                 Any sharing of personal information should be limited to what is necessary for the relevant purpose.
+            </p>
+        </section>
+          <section class="privacy-section">
+              <section class="privacy-section">
+            <div class="privacy-section-heading">
+        <span class="privacy-number" tabindex="0">05</span>
+        <h2>Data Retention and Security</h2>
+    </div> 
+
+            <p>
+                BETTR will take reasonable measures to protect personal information against unauthorized access, disclosure, alteration, or loss.
+            </p>
+
+            <p>
+                Personal information will be retained only for as long as necessary to fulfill the purposes for which it was collected, comply with applicable legal obligations, or resolve relevant disputes.
+            </p>
+
+            <p>
+                However, no method of electronic transmission or storage can be guaranteed to be completely secure.
+            </p>
+        </section>
+         <section class="privacy-section">
+              <section class="privacy-section">
+            <div class="privacy-section-heading">
+        <span class="privacy-number" tabindex="0">06</span>
+        <h2>Your Privacy Rights</h2>
+    </div> 
+
+            <p>
+                Subject to applicable laws and limitations, you may have the right to:
+            </p>
+
+            <ul>
+                <li>Request access to your personal information</li>
+                <li>Request corrections to inaccurate or outdated information</li>
+                <li>Request the deletion or blocking of information when legally appropriate</li>
+                <li>Object to certain forms of processing</li>
+                <li>Withdraw consent where processing is based on consent</li>
+                <li>Raise concerns about how your personal information is handled</li>
+            </ul>
+
+            <p>
+                To exercise your rights or ask questions about this policy, please contact BETTR using the contact information provided on our website.
+            </p>
+        </section>
+          <section class="privacy-section">
+            <div class="privacy-section-heading">
+        <span class="privacy-number" tabindex="0">07</span>
+        <h2>Cookies and Third-Party Services</h2>
+    </div>
+
+            <p>
+                The website may use cookies or similar technologies if necessary for its functionality or if third-party services, such as analytics tools, are implemented.
+            </p>
+
+            <p>
+                If these technologies are used, BETTR should provide appropriate information about their purposes and any relevant choices available to visitors.
+            </p>
+        </section>
+         <section class="privacy-section">
+             <div class="privacy-section-heading">
+        <span class="privacy-number" tabindex="0">08</span>
+        <h2>Changes to This Privacy Policy</h2>
+    </div> 
+
+            <p>
+                BETTR may update this Privacy Policy when its website, services, or data-handling practices change. Updates will be published on this page, together with the revised date.
+            </p>
+        </section>
+        <section class="privacy-section">
+            <div class="privacy-section-heading">
+        <span class="privacy-number" tabindex="0">09</span>
+        <h2>Contact Us</h2>
+    </div>
+
+            <p>
+                If you have questions, concerns, or requests regarding this Privacy Policy or your personal information, you may contact us through the contact details provided on the BETTR website.
+            </p>
+
+            <p>
+                <a href="contact.html" tabindex="0">Email: hello@examplewebsite142.com</a>
             </p>
         </section>
     </main>
@@ -157,12 +382,12 @@
                 <div class="col-12 md:col-3">
                     <ul class="list-unstyled d-flex flex-column md:flex-column md:justify-content-between gap-2 mb-0">
                         <li class="nav-item fg-2"><a class="nav-link" href="#">Help</a></li>
-                        <li class="nav-item fg-2"><a class="nav-link" href="privacy.html">Privacy Policy</a></li>
+                        <li class="nav-item fg-2"><a class="nav-link" href="#">Privacy Policy</a></li>
                         <li class="nav-item fg-2"><a class="nav-link" href="terms.html">Terms and Conditions</a></li>
                     </ul>
                 </div>
                 <div class="col-12 md:col-3">
-                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
+                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0 bg-primary">
                         <li><b>Get in touch:</b></li>
                         <li class="fs-sm"><a href="contact.html">hello@examplewebsite142.com</a></li>
                         <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">

@@ -9,7 +9,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
     <link rel="stylesheet" href="styles/style.css">
-    <script src="js/navigation.js" defer></script>
 </head>
 <body class="d-flex flex-column min-vh-100">
     <nav class="navbar md:navbar-expand bg-1 fixed-top py-3 border-bottom">
@@ -34,7 +33,7 @@
                 </div>
                 <div class="drawer-body md:justify-content-between md:mx-12">
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 mt-3 md:mt-0">
-                        <ul class="nav navbar-nav nav-underline gap-2 md:gap-4">
+                        <ul class="nav navbar-nav gap-2 md:gap-4">
                             <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
                             <li class="nav-item"><a class="nav-link" href="index.html#shop">Shop</a></li>
                         </ul>
@@ -56,7 +55,69 @@
         </div>
     </nav>
     <header></header>
-    <main></main>
+    <main>
+           <!-- Header: "Terms and Conditions" band -->
+    <header class="bg-secondary py-12">
+      <div class="container pt-8">
+          <h1 class="fw-bold mb-4">Terms and Conditions.</h1>
+          <p class="text-muted small mb-0 terms-intro">
+              At BETTR, we value fairness and transparency.<br>
+              Please take a moment to review our terms and conditions
+              before placing an order or using our website.
+          </p>
+      </div>
+    </header>
+
+    <!-- Section 2: Terms -->
+    <section class="terms-body">
+        <div class="container">
+            <ol class="list-unstyled terms-list">
+                <li class="terms-item">
+                    <span class="terms-number" aria-hidden="true">01</span>
+                    <div>
+                        <h2>General</h2>
+                        <p>By accessing or using our website, you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, please do not use our website or place an order.</p>
+                    </div>
+                </li>
+                <li class="terms-item">
+                    <span class="terms-number" aria-hidden="true">02</span>
+                    <div>
+                        <h2>General</h2>
+                        <p>All orders are subject to availability and confirmation. We use an email-based ordering system, and by clicking the Order Now button, you agree to receive a pre-filled email draft with your selected items, size, quantity, and other relevant details. Payment is made through methods listed on our website.</p>
+                    </div>
+                </li>
+                <li class="terms-item">
+                    <span class="terms-number" aria-hidden="true">03</span>
+                    <div>
+                        <h2>Shipping and Delivery</h2>
+                        <p>We will do our best to process and deliver your order within the estimated timeframe. Delivery times may vary depending on your location and the courier service. Shipping fees will be clearly stated on the website before you place your order.</p>
+                    </div>
+                </li>
+                <li class="terms-item">
+                    <span class="terms-number" aria-hidden="true">04</span>
+                    <div>
+                        <h2>Returns and Exchanges</h2>
+                        <p>We accept returns or exchanges for items that are defective, damaged, size mismatch, or do not match your order. Requests must be made within seven (7) days upon receiving your item.</p>
+                    </div>
+                </li>
+                <li class="terms-item">
+                    <span class="terms-number" aria-hidden="true">05</span>
+                    <div>
+                        <h2>Limitation of Liability</h2>
+                        <p>BETTR is not responsible for any indirect, incidental, or consequential damages arising from the use of our website or products. We strive to ensure the accuracy of the information on our website, but we do not guarantee that it is free from errors or omissions.</p>
+                    </div>
+                </li>
+                <li class="terms-item">
+                    <span class="terms-number" aria-hidden="true">06</span>
+                    <div>
+                        <h2>Changes to Terms</h2>
+                        <p>We may update these Terms and Conditions from time to time. Any changes will be posted on this page with the updated effective date. Please check this page regularly for updates.</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+    </main>
     <footer class="bg-1 mt-auto" id="contact">
         <div class="container pt-4">
             <div class="row g-4 mb-12 mt-2">
@@ -76,11 +137,11 @@
                     <ul class="list-unstyled d-flex flex-column md:flex-column md:justify-content-between gap-2 mb-0">
                         <li class="nav-item fg-2"><a class="nav-link" href="#">Help</a></li>
                         <li class="nav-item fg-2"><a class="nav-link" href="privacy.html">Privacy Policy</a></li>
-                        <li class="nav-item fg-2"><a class="nav-link" href="terms.html">Terms and Conditions</a></li>
+                        <li class="nav-item fg-2"><a class="nav-link" href="#">Terms and Conditions</a></li>
                     </ul>
                 </div>
                 <div class="col-12 md:col-3">
-                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
+                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0 bg-primary">
                         <li><b>Get in touch:</b></li>
                         <li class="fs-sm"><a href="contact.html">hello@examplewebsite142.com</a></li>
                         <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
@@ -95,5 +156,6 @@
             <span class="fg-1">&copy; 2026 BETTR. All rights reserved.</span>
         </div>
     </footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
 </body>
 </html>

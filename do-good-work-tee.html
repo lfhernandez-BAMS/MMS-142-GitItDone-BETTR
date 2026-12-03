@@ -11,8 +11,8 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
     <!--REMINDER: For custom css and js, make sure to update the link to the proper files-->
     <link rel="stylesheet" href="styles/style.css">
-    <script src="js/navigation.js" defer></script>
     <script src="js/order-mailto.js" defer></script>
+    <script src="js/tabs.js" defer></script>
 </head>
 <body class="d-flex flex-column min-vh-100">
     <nav class="navbar md:navbar-expand bg-1 fixed-top py-3 border-bottom">
@@ -40,7 +40,7 @@
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 mt-3 md:mt-0">
                         <ul class="nav navbar-nav gap-2 md:gap-4">
                             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html#shop">Shop</a></li>
+                            <li class="nav-item"><a class="nav-link active fw-bold" aria-current="page" href="index.html#shop">Shop</a></li>
                         </ul>
                     </div>
                     <div class="d-flex flex-column md:flex-row md:align-items-center md:ms-auto gap-3 md:gap-4 mt-3 md:mt-0">
@@ -82,7 +82,7 @@
                         </button>
                     </li>
                     <li>
-                        <button type="button" class="btn p-0 border rounded-0 thumbnail-btn" data-image="images/cat003.jpg" aria-label="Preview-3">
+                        <button type="button" class="btn p-0 border rounded-0 thumbnail-btn" data-image="images/do-good-work-tee003.png" aria-label="Preview-3">
                         <img src="images/do-good-work-tee003.png" alt="product-preview-3" class="img-fluid d-block" style="width: 84px; height: auto;">
                         </button>
                     </li>
@@ -120,7 +120,7 @@
                         <h3 class="h6 fw-semibold mb-3">Select Quantity</h3>
                         <div class="d-inline-flex border">
                             <button type="button" id="decrease-qty" class="btn text-dark text-decoration-none px-3" aria-label="decrease quantity">-</button>
-                            <input type="number" id="item-quantity" value="1" min="1" aria-label="quantity" class="form-control border-0 text-center p-0" style="width: 48px;">
+                            <input type="number" id="item-quantity" value="1" min="1" aria-label="quantity" class="form-control border-0 text-center p-0" style="width: 48px;" tabindex="-1">
                             <button type="button" id="increase-qty" class="btn text-dark text-decoration-none px-3" aria-label="increase quantity">+</button>
                         </div>
                     </div>
@@ -151,12 +151,15 @@
             
             <div class="col-12 md:col-6">
                 <!-- Tab Navigation Bar -->
-                <ul class="nav border-secondary-subtle gap-6 mb-6" role="tablist">
+                <ul class="nav flex-wrap border-secondary-subtle gap-6 mb-6" role="tablist" aria-label="Product information">
                 <li class="nav-item" role="presentation">
                     <button
                     type="button"
-                    class="nav-link active px-0 pb-3 text-dark fw-semibold border-0 border-bottom border-2 border-info rounded-0 bg-transparent"
-                    aria-current="page"
+                    id="tab-details"
+                    role="tab"
+                    aria-controls="panel-details"
+                    aria-selected="true"
+                    class="nav-link active px-0 pb-3 text-dark fw-semibold fs-sm md:fs-md border-0 border-bottom border-2 border-info rounded-0 bg-transparent"
                     >
                     Details
                     </button>
@@ -164,7 +167,12 @@
                 <li class="nav-item" role="presentation">
                     <button
                     type="button"
-                    class="nav-link px-0 pb-3 text-muted border-0 rounded-0 bg-transparent"
+                    id="tab-size"
+                    role="tab"
+                    aria-controls="panel-size"
+                    aria-selected="false"
+                    tabindex="-1"
+                    class="nav-link px-0 pb-3 text-muted fs-sm md:fs-md border-0 rounded-0 bg-transparent"
                     >
                     Size Chart
                     </button>
@@ -172,7 +180,12 @@
                 <li class="nav-item" role="presentation">
                     <button
                     type="button"
-                    class="nav-link px-0 pb-3 text-muted border-0 rounded-0 bg-transparent"
+                    id="tab-care"
+                    role="tab"
+                    aria-controls="panel-care"
+                    aria-selected="false"
+                    tabindex="-1"
+                    class="nav-link px-0 pb-3 text-muted fs-sm md:fs-md border-0 rounded-0 bg-transparent"
                     >
                     Care Instructions
                     </button>
@@ -180,14 +193,50 @@
                 </ul>
 
                 <!--Tab Content: Details-->
-                <div>
-                <!--REMINDER: replace filler text with the correct text (see mockups in figma file)-->
+                <div id="panel-details" role="tabpanel" aria-labelledby="tab-details" tabindex="0">
                 <p class="text-muted mb-6">
-                    Designed for comfort, made for every day. The Everyday Comfort Tee combines a clean, 
-                    minimalist look with an effortless feel, making it a reliable choice for any occasion. 
-                    Whether you're relaxing at home or heading out, it's a reminder that feeling good starts with the simple things.
+                    A simple and meaningful T-shirt made for people who believe 
+                    in doing their best. The Do Good Work Tee reminds you to 
+                    focus on your craft, stay consistent, and let your efforts speak 
+                    for themselves. With its clean, minimalist look, it's designed 
+                    for everyday wear and for those who value hard work, 
+                    purpose, and progress.
                 </p>
+                </div>
 
+                <!--Tab Content: Size Chart-->
+                <div id="panel-size" role="tabpanel" aria-labelledby="tab-size" tabindex="0" hidden>
+                <div class="table-responsive mb-6">
+                    <table class="table">
+                        <caption>Do Good Work Tee size chart, in centimeters</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Size</th>
+                                <th scope="col">Chest width</th>
+                                <th scope="col">Length</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">XS</th><td>52</td><td>68</td></tr>
+                            <tr><th scope="row">S</th><td>54</td><td>70</td></tr>
+                            <tr><th scope="row">M</th><td>56</td><td>72</td></tr>
+                            <tr><th scope="row">L</th><td>58</td><td>74</td></tr>
+                            <tr><th scope="row">XL</th><td>60</td><td>76</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small text-muted mb-6">Chest width is measured flat, from armpit to armpit. Length is measured from the highest point of the shoulder to the hem.</p>
+                </div>
+
+                <!--Tab Content: Care Instructions-->
+                <div id="panel-care" role="tabpanel" aria-labelledby="tab-care" tabindex="0" hidden>
+                <ul class="mb-6">
+                    <li>Machine wash cold, inside out.</li>
+                    <li>Do not bleach.</li>
+                    <li>Tumble dry low, or hang dry to keep the shape.</li>
+                    <li>Iron on low heat on the reverse side, away from the print.</li>
+                    <li>Wash with similar colors.</li>
+                </ul>
                 </div>
             </div>
 
@@ -226,15 +275,14 @@
                     </ul>
                 </div>
                 <div class="col-12 md:col-3">
-                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
+                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0 bg-primary">
                         <li><b>Get in touch:</b></li>
                         <li class="fs-sm"><a href="contact.html">hello@examplewebsite142.com</a></li>
                         <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
                             <li><img src="images/insta-icon.png" alt="instagram-link" style="width: 24px;height: auto;"></li>
-                        </ul>
                     </ul>
-                                            
-                </div>
+                    </ul>
+               </div>
             </div>
         </div>
         <div class="d-flex pb-4 border-top border-2 border-black m-5 md:m-12">

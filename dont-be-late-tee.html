@@ -11,8 +11,8 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
     <!--REMINDER: For custom css and js, make sure to update the link to the proper files-->
     <link rel="stylesheet" href="styles/style.css">
-    <script src="js/navigation.js" defer></script>
     <script src="js/order-mailto.js" defer></script>
+    <script src="js/tabs.js" defer></script>
 </head>
 <body class="d-flex flex-column min-vh-100">
     <nav class="navbar md:navbar-expand bg-1 fixed-top py-3 border-bottom">
@@ -38,15 +38,15 @@
                 </div>
                 <div class="drawer-body md:justify-content-between md:mx-12">
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 mt-3 md:mt-0">
-                        <ul class="nav navbar-nav nav-underline gap-2 md:gap-4">
+                        <ul class="nav navbar-nav gap-2 md:gap-4">
                             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                            <li class="nav-item"><a class="nav-link" href="index.html#shop">Shop</a></li>
+                            <li class="nav-item"><a class="nav-link active fw-bold" aria-current="page" href="index.html#shop">Shop</a></li>
                         </ul>
                     </div>
                                         <div class="d-flex flex-column md:flex-row md:align-items-center md:ms-auto gap-3 md:gap-4 mt-3 md:mt-0">
                         <ul class="nav navbar-nav gap-2 md:gap-4">
                         <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                         </ul>
                     </div>
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 md:mb-1 ">
@@ -64,7 +64,7 @@
     </header>
     <main>
         <!--Section 1: Product Preview & Order Details-->
-        <section class="bg-2 py-8 px-4 md:px-12 my-12">
+        <section class="bg-3 py-12 px-4 md:px-12 mt-12">
             <div class="container">
                 <div class="row g-8 align-items-start">
 
@@ -73,25 +73,25 @@
                     <!--Leftmost: Thumbnails-->
                     <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
                     <li>
-                        <button type="button" class="btn p-0 border border-2 border-info rounded-0 thumbnail-btn" data-image="images/cat001.jpg" aria-label="product-preview-1">
-                        <img src="images/cat001.jpg" alt="shirt-front-view" class="img-fluid d-block" style="width: 84px; height: auto;">
+                        <button type="button" class="btn p-0 border border-2 border-info rounded-0 thumbnail-btn" data-image="images/dont-be-late-tee001.png" aria-label="product-preview-1">
+                        <img src="images/dont-be-late-tee001.png" alt="shirt-front-view" class="img-fluid d-block" style="width: 84px; height: auto;">
                         </button>
                     </li>
                     <li>
-                        <button type="button" class="btn p-0 border rounded-0 thumbnail-btn" data-image="images/cat002.jpg" aria-label="product-preview-2">
-                        <img src="images/cat002.jpg" alt="shirt-back-view" class="img-fluid d-block" style="width: 84px; height: auto;">
+                        <button type="button" class="btn p-0 border rounded-0 thumbnail-btn" data-image="images/dont-be-late-tee002.png" aria-label="product-preview-2">
+                        <img src="images/dont-be-late-tee002.png" alt="shirt-back-view" class="img-fluid d-block" style="width: 84px; height: auto;">
                         </button>
                     </li>
                     <li>
-                        <button type="button" class="btn p-0 border rounded-0 thumbnail-btn" data-image="images/cat003.jpg" aria-label="product-preview-3">
-                        <img src="images/cat003.jpg" alt="shirt-neckline" class="img-fluid d-block" style="width: 84px; height: auto;">
+                        <button type="button" class="btn p-0 border rounded-0 thumbnail-btn" data-image="images/dont-be-late-tee003.png" aria-label="product-preview-3">
+                        <img src="images/dont-be-late-tee003.png" alt="shirt-neckline" class="img-fluid d-block" style="width: 84px; height: auto;">
                         </button>
                     </li>
                     </ul>
 
                     <!--Middle: Main Image-->
                     <div class="flex-grow-1">
-                    <img id="main-product-image" src="images/cat001.jpg" alt="product-preview-1" class="img-fluid w-100">
+                    <img id="main-product-image" src="images/dont-be-late-tee001.png" alt="product-preview-1" class="img-fluid w-100">
                     </div>
                 </div>
 
@@ -121,7 +121,7 @@
                         <h3 class="h6 fw-semibold mb-3">Select Quantity</h3>
                         <div class="d-inline-flex border">
                             <button type="button" id="decrease-qty" class="btn text-dark text-decoration-none px-3" aria-label="decrease quantity">-</button>
-                            <input type="number" id="item-quantity" value="1" min="1" aria-label="quantity" class="form-control border-0 text-center p-0" style="width: 48px;">
+                            <input type="number" id="item-quantity" value="1" min="1" aria-label="quantity" class="form-control border-0 text-center p-0" style="width: 48px;" tabindex="-1">
                             <button type="button" id="increase-qty" class="btn text-dark text-decoration-none px-3" aria-label="increase quantity">+</button>
                         </div>
                     </div>
@@ -145,28 +145,35 @@
         </section>
 
         <!--Section 2: Product Details-->
-        <section class="bg-secondary py-8 px-4 md:px-12">
+        <section class="py-8 px-4 md:px-12 mb-12">
         <div class="container">
             <div class="row g-8 align-items-start">
 
             
             <div class="col-12 md:col-6">
-                <!-- Tab Navigation Bar -->
-                <ul class="nav border-secondary-subtle gap-6 mb-6 pb-3" role="tablist">
+               <!-- Tab Navigation Bar -->
+                <ul class="nav flex-wrap border-secondary-subtle gap-6 mb-6" role="tablist" aria-label="Product information">
                 <li class="nav-item" role="presentation">
                     <button
                     type="button"
-                    class="nav-link active px-0 pb-3 fg-black fw-semibold border-0 border-bottom border-2 border-info rounded-0 bg-transparent"
-                    aria-current="page"
+                    id="tab-details"
+                    role="tab"
+                    aria-controls="panel-details"
+                    aria-selected="true"
+                    class="nav-link active px-0 pb-3 text-dark fw-semibold fs-sm md:fs-md border-0 border-bottom border-2 border-info rounded-0 bg-transparent"
                     >
                     Details
                     </button>
                 </li>
-                <!--THIS SECTION DOES NOT WORK YET, only a placeholder-->
                 <li class="nav-item" role="presentation">
                     <button
                     type="button"
-                    class="nav-link px-0 pb-3 fg-black border-0 rounded-0 bg-transparent"
+                    id="tab-size"
+                    role="tab"
+                    aria-controls="panel-size"
+                    aria-selected="false"
+                    tabindex="-1"
+                    class="nav-link px-0 pb-3 text-muted fs-sm md:fs-md border-0 rounded-0 bg-transparent"
                     >
                     Size Chart
                     </button>
@@ -174,32 +181,70 @@
                 <li class="nav-item" role="presentation">
                     <button
                     type="button"
-                    class="nav-link px-0 pb-3 fg-black border-0 rounded-0 bg-transparent"
+                    id="tab-care"
+                    role="tab"
+                    aria-controls="panel-care"
+                    aria-selected="false"
+                    tabindex="-1"
+                    class="nav-link px-0 pb-3 text-muted fs-sm md:fs-md border-0 rounded-0 bg-transparent"
                     >
                     Care Instructions
                     </button>
                 </li>
-                <!--End of Placeholder Section-->
                 </ul>
 
                 <!--Tab Content: Details-->
-                <div>
-                <!--REMINDER: replace filler text with the correct text (see mockups in figma file)-->
-                <p class="text-muted mb-6 border-top pt-4">
-                    Good things start with showing up. The <b>Don't Be Late Tee</b> pairs a simple statement with a clean, effortless
-                        design, making it an easy choice for everyday wear. Whether you're heading out or taking on the day. It's
-                        a reminder to show up, stay present, and make the most of what's ahead.
-                    </b>
+                <div id="panel-details" role="tabpanel" aria-labelledby="tab-details" tabindex="0">
+                <p class="text-muted mb-6">
+                   Good things start with showing up. The Don't Be Late Tee 
+                    pairs a simple statement with a clean, effortless design, 
+                    making it an easy choice for everyday wear. Whether you're 
+                    heading out or taking on the day, it's a reminder to show up, 
+                    stay present, and make the most of what's ahead.
                 </p>
+                </div>
 
+                <!--Tab Content: Size Chart-->
+                <div id="panel-size" role="tabpanel" aria-labelledby="tab-size" tabindex="0" hidden>
+                <div class="table-responsive mb-6">
+                    <table class="table">
+                        <caption>Don't Be Late Tee size chart, in centimeters</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Size</th>
+                                <th scope="col">Chest width</th>
+                                <th scope="col">Length</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">XS</th><td>52</td><td>68</td></tr>
+                            <tr><th scope="row">S</th><td>54</td><td>70</td></tr>
+                            <tr><th scope="row">M</th><td>56</td><td>72</td></tr>
+                            <tr><th scope="row">L</th><td>58</td><td>74</td></tr>
+                            <tr><th scope="row">XL</th><td>60</td><td>76</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small text-muted mb-6">Chest width is measured flat, from armpit to armpit. Length is measured from the highest point of the shoulder to the hem.</p>
+                </div>
+
+                <!--Tab Content: Care Instructions-->
+                <div id="panel-care" role="tabpanel" aria-labelledby="tab-care" tabindex="0" hidden>
+                <ul class="mb-6">
+                    <li>Machine wash cold, inside out.</li>
+                    <li>Do not bleach.</li>
+                    <li>Tumble dry low, or hang dry to keep the shape.</li>
+                    <li>Iron on low heat on the reverse side, away from the print.</li>
+                    <li>Wash with similar colors.</li>
+                </ul>
                 </div>
             </div>
 
             
             <div class="col-12 md:col-6 d-flex flex-row gap-4 py-12 ">
-                <img src="images/cat001.jpg" alt="Don't Be Late Tee front display" class="img-fluid detail-gallery-img">
-                <img src="images/cat002.jpg" alt="Don't Be Late Tee back display" class="img-fluid detail-gallery-img">
-                <img src="images/cat003.jpg" alt="Don't Be Late Tee detail display" class="img-fluid detail-gallery-img">
+                <img src="images/dont-be-late-tee001.png" alt="Don't Be Late Tee front display" class="img-fluid detail-gallery-img">
+                <img src="images/dont-be-late-tee002.png" alt="Don't Be Late Tee back display" class="img-fluid detail-gallery-img">
+                <img src="images/dont-be-late-tee003.png" alt="Don't Be Late Tee detail display" class="img-fluid detail-gallery-img">
             </div>
 
             </div>
@@ -230,15 +275,14 @@
                     </ul>
                 </div>
                 <div class="col-12 md:col-3">
-                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
+                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0 bg-primary">
                         <li><b>Get in touch:</b></li>
                         <li class="fs-sm"><a href="contact.html">hello@examplewebsite142.com</a></li>
                         <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
                             <li><img src="images/insta-icon.png" alt="instagram-link" style="width: 24px;height: auto;"></li>
-                        </ul>
                     </ul>
-                                            
-                </div>
+                    </ul>
+               </div>
             </div>
         </div>
         <div class="d-flex pb-4 border-top border-2 border-black m-5 md:m-12">
