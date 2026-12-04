@@ -7,6 +7,7 @@ are important notices.
 ----end of notice----
 
 ----<NEW!> Updates 12/03/2026----
+
 Post Assignment 2 Improvements
 1. fixed styling on navbar so every page matches layout
 2. fixed styling error and missing "(required)" text for input labels on contact page, number readability issue on privacy page (changed fixed color to default theme-responsive color)
@@ -14,6 +15,7 @@ Post Assignment 2 Improvements
 4. added screen size responsive font size for product page details, size chart, and care instruction headings
 5. fixed and added tabindexes in multiple sections in all html files for better keyboard navigation
 6. fixed Alt Text for images
+
 ----end of Updates----
 
 ----Updates 11/20/2026----
