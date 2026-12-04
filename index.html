@@ -4,16 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home | BETTR</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
     <link rel="stylesheet" href="styles/style.css">
-    <script src="js/navigation.js" defer></script>
 </head>
-<body class="d-flex flex-column min-vh-100">
-    <nav class="navbar md:navbar-expand bg-1 fixed-top py-3 border-bottom">
-        <div class="container md:ps-12 md:pe-12">
+<body class="d-flex flex-column min-vh-100" data-bs-spy="scroll" data-bs-target="#navbar-home" data-bs-smooth="true">
+    <nav id="navbar-home" class="navbar md:navbar-expand bg-1 fixed-top py-3 border-bottom">
+        <div class="container">
         
             <a class="navbar-brand" href="index.html">
                 <picture>
@@ -35,15 +34,15 @@
                 </div>
                 <div class="drawer-body md:justify-content-between md:mx-12">
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 mt-3 md:mt-0">
-                        <ul class="nav navbar-nav nav-underline gap-2 md:gap-4">
-                            <li class="nav-item"><a class="nav-link  active" aria-current="page" href="index.html#home">Home</a></li>
-                            <li class="nav-item"><a class="nav-link" href="index.html#shop">Shop</a></li>
+                        <ul class="nav navbar-nav gap-2 md:gap-4">
+                            <li class="nav-item"><a class="nav-link" aria-current="page" href="#home">Home</a></li> <!--added fw-bold to current page-->
+                            <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
                         </ul>
                     </div>
                     <div class="d-flex flex-column md:flex-row md:align-items-center md:ms-auto gap-3 md:gap-4 mt-3 md:mt-0">
-                        <ul class="nav navbar-nav nav-underline gap-2 md:gap-4">
-                        <li class="nav-item"><a class="nav-link btn btn-dark" href="index.html#about">About</a></li>
-                        <li class="nav-item"><a class="nav-link btn btn-dark" href="contact.html">Contact</a></li>
+                        <ul class="nav navbar-nav gap-2 md:gap-4"> <!--removed nav-underline-->
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                         </ul>
                     </div>
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 md:mb-1 ">
@@ -59,16 +58,16 @@
     </nav>
     <header>
 
-        <section id="home" class="hero-section text-center">
+        <section class="hero-section text-center">
 
-            <div class="container">
+            <div id="home" class="container">
 
                 <p class="eyebrow">
                     SIMPLE SHIRTS. BIGGER HABITS.
                 </p>
 
 
-                <h1>
+                <h1 tabindex="0">
                     Wear Better. Do Better.
                     <br>
                     Simply BETTR.
@@ -109,15 +108,15 @@
     </header>
     <main>
 
-        <section id="shop" class="products-section bg-1">
+        <section class="products-section bg-1">
 
-            <div class="container">
+            <div id="shop" class="container">
 
                 <!-- SECTION HEADING -->
 
                 <div class="section-heading text-center">
 
-                    <p class="eyebrow">
+                    <p class="eyebrow" tabindex="0">
                         FEATURED PRODUCTS
                     </p>
 
@@ -189,7 +188,7 @@
                             <img class="img-fluid w-50 h-auto"
                                 src="images/everyday-comfort-tee001.png"
                                 class="product-image"
-                                alt="BETTR Everyday Comfort T-shirt">
+                                alt=" BETTR Everyday Comfort T-shirt">
 
 
                             <div class="product-info py-4 text-center md:text-start">
@@ -235,7 +234,7 @@
                                 <img class="img-fluid w-50 h-auto"
                                     src="images/do-good-work-tee001.png"
                                     class="product-image"
-                                    alt="BETTR Do Good Work T-shirt">
+                                    alt=" BETTR Do Good Work T-shirt">
                             
 
                                 <div class="product-info py-4 text-center md:text-start">
@@ -286,10 +285,10 @@
                 <img class="img-fluid w-60 h-auto"
                     src="images/about-img.png"
                     class="about-image"
-                    alt="BETTR about image">
+                    alt=" BETTR about image">
 
 
-                <p class="eyebrow pt-8">
+                <p class="eyebrow pt-8" tabindex="0">
                     ABOUT BETTR
                 </p>
 
@@ -331,9 +330,9 @@
                 </div>
                 <div class="col-12 md:col-3">
                     <ul class="list-unstyled d-flex flex-column md:flex-column md:justify-content-between gap-2 mb-0">
-                        <li class="nav-item fg-2"><a class="nav-link" href="index.html#home">Home</a></li>
-                        <li class="nav-item fg-2"><a class="nav-link" href="index.html#shop">Shop</a></li>
-                        <li class="nav-item fg-2"><a class="nav-link" href="index.html#about">About</a></li>
+                        <li class="nav-item fg-2"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item fg-2"><a class="nav-link" href="#shop">Shop</a></li>
+                        <li class="nav-item fg-2"><a class="nav-link" href="#about">About</a></li>
                         <li class="nav-item fg-2"><a class="nav-link" href="contact.html">Contact</a></li>
                     </ul>
                 </div>

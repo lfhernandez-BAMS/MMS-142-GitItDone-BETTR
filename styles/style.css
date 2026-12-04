@@ -88,6 +88,19 @@ footer a {
     font-weight: 400;
 }
 
+#navbar-home .nav-link.active {
+    font-weight: 700;
+}
+
+#home,
+#shop
+{
+    scroll-margin-top: 85px;
+}
+
+#about {
+    scroll-margin-top: 60px;
+}
 /* - index.html SHOP / FEATURED PRODUCTS stylesheet - */
 
 /* =========================

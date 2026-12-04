@@ -6,7 +6,17 @@ are important notices.
 
 ----end of notice----
 
-----New Updates 11/20/2026----
+----<NEW!> Updates 12/03/2026----
+Post Assignment 2 Improvements
+1. fixed styling on navbar so every page matches layout
+2. fixed styling error and missing "(required)" text for input labels on contact page, number readability issue on privacy page (changed fixed color to default theme-responsive color), head section <link> tag fixes
+3. removed navigation.js (now obsolete) on all html files, replaced with static aria-current and fw-bold for non index.html files. for index.html, replaced with scrollspy from bootstrap
+4. added screen size responsive font size for product page details, size chart, and care instruction headings
+5. fixed and added tabindexes in multiple sections in all html files for better keyboard navigation
+6. fixed Alt Text for images
+----end of Updates----
+
+----Updates 11/20/2026----
 
 DO NOT USE product-1.html and script.js as template for navbar & footer
 and navigation script respectively anymore. these files are already obsolete and has not been updated

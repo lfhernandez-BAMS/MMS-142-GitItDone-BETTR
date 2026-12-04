@@ -10,7 +10,6 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
     <!--custom css goes AFTER bootstrap so our styles can override it-->
     <link rel="stylesheet" href="styles/style.css">
-    <script src="js/navigation.js" defer></script>
     <script src="js/contact-mailto.js" defer></script>
 </head>
 <body class="d-flex flex-column min-vh-100">
@@ -45,7 +44,7 @@
                     <div class="d-flex flex-column md:flex-row md:align-items-center md:ms-auto gap-3 md:gap-4 mt-3 md:mt-0">
                         <ul class="nav navbar-nav gap-2 md:gap-4">
                         <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link active fw-bold" aria-current="page" href="contact.html">Contact</a></li>
                         </ul>
                     </div>
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 md:mb-1 ">
@@ -71,7 +70,7 @@
         </div>
     </header>
 
-    <main>
+    <main id="contact">
         <!--Section 1: Contact Info (left) and Message Form (right)-->
         <section class="py-12 bg-standard">
             <div class="container py-8">
@@ -118,15 +117,15 @@
                     <div class="col-12 lg:col-6">
                         <form id="form-contact-message" class="bg-3 p-6 md:p-10">
                             <div class="mb-6">
-                                <label for="form-contact-name" class="form-label fw-bold">Name</label>
+                                <label for="form-contact-name" class="form-label fw-bold">Name <span class="muted fw-normal">(required)</span></label>
                                 <input type="text" id="form-contact-name" name="name" class="form-control rounded-0 contact-form-input" autocomplete="name" required>
                             </div>
                             <div class="mb-6">
-                                <label for="form-contact-email" class="form-label fw-bold">Email Address</label>
+                                <label for="form-contact-email" class="form-label fw-bold">Email Address <span class="muted fw-normal">(required)</span></label>
                                 <input type="email" id="form-contact-email" name="email" class="form-control rounded-0 contact-form-input" autocomplete="email" required>
                             </div>
                             <div class="mb-6">
-                                <label for="form-contact-text" class="form-label fw-bold">Message</label>
+                                <label for="form-contact-text" class="form-label fw-bold">Message <span class="muted fw-normal">(required)</span></label>
                                 <textarea id="form-contact-text" name="message" rows="5" class="form-control rounded-0 contact-form-input" required></textarea>
                             </div>
 
@@ -157,7 +156,7 @@
                         <li class="nav-item fg-2"><a class="nav-link" href="index.html">Home</a></li>
                         <li class="nav-item fg-2"><a class="nav-link" href="index.html#shop">Shop</a></li>
                         <li class="nav-item fg-2"><a class="nav-link" href="index.html#about">About</a></li>
-                        <li class="nav-item fg-2"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item fg-2"><a class="nav-link" href="#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="col-12 md:col-3">
@@ -168,9 +167,9 @@
                     </ul>
                 </div>
                 <div class="col-12 md:col-3">
-                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
+                    <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0 bg-primary"><!--fixed dark mode white font color by adding bg-primary-->
                         <li><b>Get in touch:</b></li>
-                        <li class="fs-sm"><a href="contact.html">hello@examplewebsite142.com</a></li>
+                        <li class="fs-sm"><a href="#contact">hello@examplewebsite142.com</a></li>
                         <ul class="list-unstyled d-flex flex-column md:justify-content-between gap-2 mb-0">
                             <li><img src="images/insta-icon.png" alt="instagram-link" style="width: 24px;height: auto;"></li>
                         </ul>
