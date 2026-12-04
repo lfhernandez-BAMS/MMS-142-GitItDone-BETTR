@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -38,7 +38,7 @@
                     <div class="d-flex flex-column md:flex-row md:align-items-center gap-3 md:gap-4 mt-3 md:mt-0">
                         <ul class="nav navbar-nav gap-2 md:gap-4">
                             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                            <li class="nav-item"><a class="nav-link" href="index.html#shop">Shop</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html#shop">Shop</a></li>
                         </ul>
                     </div>
                     <div class="d-flex flex-column md:flex-row md:align-items-center md:ms-auto gap-3 md:gap-4 mt-3 md:mt-0">
@@ -117,15 +117,15 @@
                     <div class="col-12 lg:col-6">
                         <form id="form-contact-message" class="bg-3 p-6 md:p-10">
                             <div class="mb-6">
-                                <label for="form-contact-name" class="form-label fw-bold">Name (required)</label>
+                                <label for="form-contact-name" class="form-label fw-bold">Name <span class="muted fw-normal">(required)</span></label>
                                 <input type="text" id="form-contact-name" name="name" class="form-control rounded-0 contact-form-input" autocomplete="name" required>
                             </div>
                             <div class="mb-6">
-                                <label for="form-contact-email" class="form-label fw-bold">Email Address (required)</label>
+                                <label for="form-contact-email" class="form-label fw-bold">Email Address <span class="muted fw-normal">(required)</span></label>
                                 <input type="email" id="form-contact-email" name="email" class="form-control rounded-0 contact-form-input" autocomplete="email" required>
                             </div>
                             <div class="mb-6">
-                                <label for="form-contact-text" class="form-label fw-bold">Message (required)</label>
+                                <label for="form-contact-text" class="form-label fw-bold">Message <span class="muted fw-normal">(required)</span></label>
                                 <textarea id="form-contact-text" name="message" rows="5" class="form-control rounded-0 contact-form-input" required></textarea>
                             </div>
 
